@@ -1,0 +1,23 @@
+name: flutter_ring_carousel
+description: A 3D ring carousel widget. Drag, fling and snap items on a circle, with full control of radius, perspective, pitch, item facing, depth effects and a center layer.
+version: 1.0.0
+homepage: https://romanticdeveloper.com
+repository: https://github.com/minhhung2556/romantic_project_flutter_ring_carousel
+topics:
+  - carousel
+  - animation
+  - 3d
+  - widget
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
