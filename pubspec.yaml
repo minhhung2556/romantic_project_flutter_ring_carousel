@@ -6,7 +6,7 @@ repository: https://github.com/minhhung2556/romantic_project_flutter_ring_carous
 topics:
   - carousel
   - animation
-  - 3d
+  - ui
   - widget
 
 environment:
